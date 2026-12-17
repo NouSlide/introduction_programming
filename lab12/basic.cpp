@@ -32,6 +32,8 @@ int main() {
         };
     }
 
+    delete[] numbers;
+
     cout << "Кол-во отрицательных элементов: " << res;
 
     return 0;
